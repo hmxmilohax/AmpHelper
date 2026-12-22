@@ -52,7 +52,7 @@ jobs:
     - name: Upload self-contained build
       uses: actions/upload-artifact@v7
       with:
-        name: "AmpHelper"
+        name: "AmpHelper-Self-Contained"
         path: publish/AmpHelper.CLI.Self-Contained/AmpHelper.exe
         retention-days: 90
 
