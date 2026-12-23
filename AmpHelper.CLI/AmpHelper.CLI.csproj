@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>AmpHelper</AssemblyName>
-    <Version>1.1</Version>
+    <Version>1.1.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
@@ -29,4 +29,12 @@
     <ProjectReference Include="..\AmpHelper.Library\AmpHelper.Library.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+	  <TrimmerRootAssembly Include="AmpHelper" />
+	  <TrimmerRootAssembly Include="AmpHelper.Library" />
+	  <TrimmerRootAssembly Include="CommandLine" />
+	  <TrimmerRootAssembly Include="DtxCS" />
+	  <TrimmerRootAssembly Include="EasyTempFolder" />
+	  <TrimmerRootAssembly Include="Mackiloha" />
+  </ItemGroup>
 </Project>
